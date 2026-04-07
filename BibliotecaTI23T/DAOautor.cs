@@ -135,7 +135,7 @@ namespace BibliotecaTI23T
         {
             try
             {
-                string query = $"update auto set {campo} = '{NovoDado}' where codigo = '{codigo}'";
+                string query = $"update autor set {campo} = '{NovoDado}' where codigo = '{codigo}'";
                 //Executar o comando
                 MySqlCommand sql = new MySqlCommand(query, this.conexao);
                 string resultado = "" + sql.ExecuteNonQuery();//Comando de inserção no banco
